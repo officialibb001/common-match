@@ -1,0 +1,10 @@
+export const GAME_NAME = "Common Match";
+export const TAGLINE = "Pair the checkout stamps before the library desk closes.";
+export const PLACE = "Library loans desk";
+export const HOW = ["Turn over two cards. Use touch, or Tab and Enter.","First reveals earn one point. Matching stamps stay face up and earn fifteen, plus five more for each match in a row, up to twenty-five.","You have a limited number of tries per set. Later sets have more pairs."];
+export const SUBJECT = "Faculty loans";
+export const SUBJECT_LABEL = "Collection name";
+export const GAME_ID: string = "memory-pairs";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
